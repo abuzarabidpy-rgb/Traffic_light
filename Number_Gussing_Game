@@ -1,0 +1,15 @@
+        #  Exercise !!!!
+        #  !@#$$**NUMBER GUSSING**$$#@! 
+            # GAME ***@@@@$$$$***
+winning_number = 48
+user_name = input("guss a number between 1 and 100 :")
+user_name = int(user_name)
+if winning_number == user_name :
+    print(" hurrey you win !!!!")
+else:
+    if user_name < winning_number:
+        print("$$**Too low**$$")
+    else:
+        print("$$**Too high**$$")
+
+    
